@@ -1,0 +1,33 @@
+{
+  "days": 5,
+  "plannedKm": 900,
+  "offers": [
+    {
+      "name": "Harbour Cars Compact",
+      "dailyRate": 32,
+      "insurancePerDay": 14,
+      "deposit": 600,
+      "fuelPolicy": "same-to-same",
+      "includedKm": 1000,
+      "extraKmPrice": 0.25
+    },
+    {
+      "name": "BudgetWheels Deal",
+      "dailyRate": 19,
+      "insurancePerDay": 22,
+      "deposit": 1500,
+      "fuelPolicy": "full-to-empty",
+      "includedKm": 500,
+      "extraKmPrice": 0.45
+    },
+    {
+      "name": "CityKey Economy",
+      "dailyRate": 27,
+      "insurancePerDay": 11,
+      "deposit": 450,
+      "fuelPolicy": "same-to-same",
+      "includedKm": 750,
+      "extraKmPrice": 0.2
+    }
+  ]
+}
